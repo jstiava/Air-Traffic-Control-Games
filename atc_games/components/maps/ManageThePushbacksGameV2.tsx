@@ -65,7 +65,6 @@ export default function ManageThePushbacksGameV2({
         guess: '',
         answer: '',
         analysis: {
-
             isLetterMatching: false,
             isSameEventOdd: false,
             isSameNumber: false,
